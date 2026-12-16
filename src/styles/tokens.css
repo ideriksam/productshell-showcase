@@ -1,0 +1,147 @@
+/*
+ * Design tokens — extracted from the ProductShell Figma design.
+ *
+ * Layers:
+ *   1. Primitive  — raw values exactly as authored in Figma.
+ *   2. Semantic   — role-based aliases consumed by components.
+ *   3. Component  — values specific to one component (splash), justified
+ *                   because they are measured Figma geometry, not reusable scale.
+ *
+ * Values are copied verbatim (including odd decimals) and intentionally
+ * NOT normalised. Source nodes are listed next to each group.
+ */
+
+:root {
+  /* ── 1. Primitive ─────────────────────────────────────────────────────── */
+
+  /* Colors — splash nodes 1:386, 1:397; navigation logo 1:411 */
+  --primitive-coral-500: #ff5543; /* brand primary; splash base + overlays */
+  --primitive-coral-480: #ff5746; /* splash background gradient end stop */
+  --primitive-coral-520: #ff5341; /* mobile splash glow (1:387) */
+  --primitive-coral-505: #fe5543; /* mobile photo overlay end (1:388) */
+  --primitive-coral-460-a85: rgb(253 96 79 / 0.85); /* #FD604FD9, mobile photo overlay start */
+  --primitive-lemon-100: #fcffb3; /* tagline accent + dividers */
+  --primitive-white: #ffffff;
+  --primitive-white-a0: rgb(255 255 255 / 0); /* #FFFFFF00 divider fade */
+  --primitive-ink-900: #181a1f; /* navigation logo fill (1:411) */
+
+  /* Font families */
+  --primitive-font-passero-one: "Passero One";
+  /* Outfit (variable, 300–700): all product UI text in frames 1:406–1:3493. */
+  --primitive-font-outfit: "Outfit Variable", "Outfit";
+
+  /* Font weights / sizes / line heights */
+  --primitive-font-weight-regular: 400;
+  --primitive-font-size-15: 15px;
+  --primitive-font-size-18: 18px;
+  --primitive-line-height-90: 0.9;
+
+  /* Spacing */
+  --primitive-space-12: 12px;
+  --primitive-space-16: 16px;
+  --primitive-space-20: 20px;
+
+  /* ── 2. Semantic ──────────────────────────────────────────────────────── */
+
+  --brand-primary: var(--primitive-coral-500);
+  --on-brand: var(--primitive-white);
+  --on-brand-accent: var(--primitive-lemon-100);
+  --ink-strong: var(--primitive-ink-900);
+
+  --typeface-display: var(--primitive-font-passero-one), ui-rounded, system-ui, sans-serif;
+  --typeface-sans: var(--primitive-font-outfit), ui-sans-serif, system-ui, sans-serif;
+
+  /* Layout widths — measured in Figma (ContainerConversation,
+     ContainerVoiceComposer, ContainerNavigation). For future screens;
+     intentionally not applied globally. */
+  --layout-conversation-max: 1000px;
+  --layout-composer-max: 800px;
+  --layout-navigation-inner: 1217px;
+
+  /* Reference canvases */
+  --layout-reference-mobile-width: 390px;
+  --layout-reference-desktop-width: 1440px;
+
+  /* Safe areas (PWA / notched devices; requires viewport-fit=cover) */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+
+  /* Motion — no animation is specified on the splash frames. Duration
+     tokens collapse to 0 under prefers-reduced-motion (see globals.css). */
+  --motion-duration-none: 0ms;
+
+  /* ── 3. Component: Splash (mobile 1:386 / desktop 1:397) ──────────────── */
+
+  /* Background (frame fill) */
+  --splash-bg-mobile: linear-gradient(
+    -0.23930237583024905deg,
+    var(--primitive-coral-500) 0%,
+    var(--primitive-coral-480) 99.196%
+  );
+  --splash-bg-desktop: linear-gradient(
+    -0.07863373199035095deg,
+    var(--primitive-coral-500) 0%,
+    var(--primitive-coral-480) 99.196%
+  );
+
+  /* Mobile glow — DecorationBackground 1:387 (368×368, blur 80, r=368) */
+  --splash-glow-size: 368px;
+  --splash-glow-blur: 80px;
+  --splash-glow-offset-x: -157px; /* from frame centre */
+  --splash-glow-offset-y: -202px;
+  --splash-glow-color: var(--primitive-coral-520);
+
+  /* Mobile photo — ImageVoiceGroceryShopping 1:388 (390×492 in a 390 frame) */
+  --splash-photo-box-ratio: 390 / 492;
+  --splash-photo-offset-left: 1px;
+  --splash-photo-bottom-ratio: -0.25384615; /* -99px / 390px frame width */
+  --splash-photo-overscan-height: 105.69%;
+  --splash-photo-overscan-top: -5.69%;
+  --splash-photo-overlay-mobile: linear-gradient(
+    to top,
+    var(--primitive-coral-460-a85) 20.02%,
+    var(--primitive-coral-505) 100%
+  );
+
+  /* Desktop photo — frame image fill of 1:397 */
+  --splash-photo-opacity-desktop: 0.08;
+  --splash-photo-overlay-desktop: linear-gradient(
+    to bottom,
+    var(--primitive-coral-500) 0%,
+    rgb(255 85 67 / 0) 51.709%
+  );
+
+  /* Brand intro — ContainerBrandIntro 1:389 / 1:398 */
+  --splash-intro-width-mobile: 373px;
+  --splash-intro-width-desktop: 433px;
+  --splash-intro-gap-mobile: var(--primitive-space-16);
+  --splash-intro-gap-desktop: var(--primitive-space-20);
+  --splash-intro-offset-x: 0.5px; /* Figma centre offset (both frames) */
+  --splash-intro-offset-y-mobile: 0.5px;
+  --splash-intro-offset-y-desktop: 18.5px;
+
+  /* Logo — LogoBrand 1:390 / 1:399 (original Figma SVG exports) */
+  --splash-logo-width-mobile: 314px;
+  --splash-logo-height-mobile: 58px;
+  --splash-logo-width-desktop: 433px;
+  --splash-logo-height-desktop: 79px;
+
+  /* Tagline — ContainerBrandTagline 1:393 / 1:402 */
+  --splash-tagline-font-size-mobile: var(--primitive-font-size-15);
+  --splash-tagline-font-size-desktop: var(--primitive-font-size-18);
+  --splash-tagline-line-height: var(--primitive-line-height-90);
+  --splash-tagline-height-mobile: 13px;
+  --splash-tagline-gap: var(--primitive-space-12);
+  --splash-divider-left: linear-gradient(
+    to left,
+    var(--primitive-lemon-100),
+    var(--primitive-white-a0)
+  );
+  --splash-divider-right: linear-gradient(
+    to right,
+    var(--primitive-lemon-100),
+    var(--primitive-white-a0)
+  );
+}

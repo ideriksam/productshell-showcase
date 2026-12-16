@@ -1,0 +1,307 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+/* Desktop viewport tall enough for the Figma 1440×1024 composition. */
+@custom-variant tall-desktop (@media (min-width: 64rem) and (min-height: 56rem));
+
+/*
+ * Tailwind theme. Product UI values are copied verbatim from the Figma frames
+ * (02_Home_VoiceHub 1:1158 and the conversation/cart/checkout states). Names describe
+ * the role; the source node appears next to values that are not self-evident.
+ */
+@theme inline {
+  --color-brand-primary: var(--brand-primary);
+  --color-on-brand: var(--on-brand);
+  --color-on-brand-accent: var(--on-brand-accent);
+  --color-ink-strong: var(--ink-strong);
+
+  --font-display: var(--typeface-display);
+  --font-sans: var(--typeface-sans);
+  --font-badge: "Urbanist", var(--typeface-sans);
+  --font-mono: "Roboto Mono", ui-monospace, monospace;
+
+  --leading-tight-90: var(--primitive-line-height-90);
+}
+
+@theme {
+  /* Brand + roles */
+  --color-brand: #ff5543;
+  --color-brand-soft: #ffe9e7; /* selected variant chip (1:718) */
+  --color-brand-text: #c53223; /* brand coral for small text: 5.4:1 on white, 5:1 on the home header tint (AA) */
+  --color-voice: #0052ff; /* voice control pill (1:1202) */
+  --color-success: #308956; /* delivery estimate, rating badge */
+  --color-danger: #e22020; /* count badge on composer basket (1:1148) */
+
+  /* Text */
+  --color-text: #404145;
+  --color-text-muted: #667085;
+  --color-text-placeholder: #bbc1ca;
+  --color-text-disclaimer: #767676; /* lightest grey with 4.5:1 on white (WCAG AA small text) */
+  --color-text-chip: #000000bf;
+  --color-ink: #0c0c0d;
+  --color-badge-ink: #333333;
+
+  /* Surfaces + borders */
+  --color-nav-border: #ececee;
+  --color-divider: #0000001a;
+  --color-composer: #ededebb3;
+  --color-composer-border: #d0d5ddb3;
+  --color-chip-border: #eef1f5;
+  --color-dash: #d0d5dd;
+  --color-card-border: #f2f1ef;
+  --color-product-border: #f7f2f2;
+  --color-product-surface: #eff2f7;
+  --color-variant: #f1f1f1;
+  --color-bubble: #efefef;
+  --color-gray-200: #eaecf0;
+  --color-glow: #ff554314;
+  --color-cart-bar-from: #404145;
+  --color-cart-bar-to: #64656a;
+  --color-on-dark-muted: #ffffffcc;
+  --color-ink-muted: #0c0c0dcc;
+  --color-badge-surface: #ffffff2b;
+  --color-badge-border-dark: #0000003d;
+  --color-pink-soft: #ffe7e4; /* decline substitution, option chips (1:2273, 1:2491) */
+  --color-disabled: #d6d6d6; /* out-of-stock button (1:2246) */
+  --color-row-highlight: #f6f0ef; /* active ingredient row (1:2645) */
+  --color-row-divider: #f2eded; /* ingredient row divider (1:2667) */
+  --color-menu-active: #f2f2f2; /* selected menu option (1:3159) */
+  --color-checkout-tint: #fcf6f5; /* item total card, order id badge (1:3325) */
+  --color-segment: #ececec; /* guest segment (1:3258) */
+  --color-segment-border: #f5f5f5;
+  --color-summary-border: #e9ebee; /* price breakdown (1:3391) */
+  --color-heading-rule: #d3d3d3; /* section heading underline (1:3284) */
+  --color-panel-from: #f8f8f8; /* recipe/checkout panel gradient (1:2636) */
+
+  /* Effects (Figma styles Shadow/xs, Shadow/lg) */
+  --shadow-xs: 0 1px 2px 0 #1018280d;
+  --shadow-lg: 0 12px 16px -4px #10182814, 0 4px 6px -2px #10182808;
+  --shadow-control: 0 1.2px 2.4px 0 #1018280d;
+  --shadow-chip-inset: inset 1px 4px 6px 0 #32323240;
+  --shadow-panel: 4px -4px 4px 0 #e7e7e73d; /* CardRecipeBasket / CardCheckout */
+  --shadow-carousel-btn: 0 0.706px 2.118px 0 #1018281a, 0 0.706px 1.412px 0 #1018280f;
+  --shadow-popover: 0 10.778px 7.186px #10182814, 0 3.593px 2.695px #10182808;
+
+  /* Layout (measured: ContainerNavigation, ContainerConversation, ContainerVoiceComposer) */
+  --container-nav: 1217px;
+  --container-conversation: 1000px;
+  --container-composer: 800px;
+  --container-greeting: 839px;
+  --container-checkout: 396px; /* CardCheckout column (Figma 1:3229) */
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    background-color: #ffffff;
+    color: var(--color-text);
+    font-family: var(--typeface-sans);
+  }
+
+  body {
+    min-height: 100dvh;
+    margin: 0;
+    /* Prevent accidental horizontal scroll from full-bleed decoration. */
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: default;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-voice);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/*
+ * Layout contract. Every size that repeats across screens comes from here; components don't
+ * invent offsets.
+ *
+ * Layers (the only z-index values in the app; use `z-(--layer-…)`):
+ *   raised   decoration inside a card (badges over an image)
+ *   dock     sticky composer + cart action, IN the document flow (its height is reserved)
+ *   header   sticky top navigation
+ *   popover  anchored menus (type picker, select menus)
+ *   sheet    bottom sheets and dialogs (also in the browser top layer when <dialog>)
+ *   toast    transient notices above everything but critical dialogs
+ *   critical blocking confirmation dialogs
+ * Floating UI never covers interactive content: the dock is in flow, popovers and sheets are
+ * user-opened and dismissible, and nothing invisible intercepts taps (decoration is
+ * pointer-events: none).
+ */
+:root {
+  --layer-raised: 1;
+  --layer-dock: 20;
+  --layer-header: 30;
+  --layer-popover: 40;
+  --layer-sheet: 50;
+  --layer-toast: 60;
+  --layer-critical: 70;
+
+  /* Header: logo row (compact on phones, Figma 72px on desktop) + the delivery-area row that
+     phones and small tablets show under it. --header-h is the total; sticky offsets and
+     scroll-padding use it. */
+  --header-main-h: 56px;
+  --header-row-h: 34px;
+  --header-h: calc(var(--header-main-h) + var(--header-row-h));
+  /* Page gutter and vertical rhythm, fluid between 320px and 1440px. */
+  --gutter: clamp(16px, 3vw + 6px, 32px);
+  --rhythm: clamp(16px, 1.6vw + 11px, 32px);
+  /* Minimum touch target for primary controls. */
+  --control: 44px;
+}
+
+@media (min-width: 40rem) {
+  :root {
+    --header-main-h: 64px;
+  }
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --header-row-h: 0px;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --header-main-h: 72px;
+  }
+}
+
+/*
+ * Shell: one document scroll. Anchors, focus and scrollIntoView keep clear of the sticky header
+ * and the composer dock (its real height is published as --dock-h by useViewportInsets).
+ */
+html {
+  scroll-padding-top: calc(var(--header-h) + 16px);
+  scroll-padding-bottom: calc(var(--dock-h, 0px) + var(--kb-inset, 0px) + 16px);
+}
+
+/* Modal open (cart sheet): the page behind must not scroll. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/*
+ * Motion, tier A (CSS). Short (150–300 ms), ease-out entrances and state changes; the reduced
+ * motion rule above collapses them to their end state. Lottie is reserved for branded moments
+ * (docs/LOTTIE-ASSET-BRIEFS.md); loading uses skeletons.
+ */
+/* Promo pagination progress: the fill is the autoplay timer (recommendation-carousel.tsx). */
+@keyframes promo-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
+}
+@keyframes sheet-up {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+/* Splash: the logo resolves with a left-to-right wipe and de-blur (no transform, so its Figma
+   geometry is exact on every frame), then the tagline fades in. ~0.9 s in total. */
+@keyframes logo-reveal {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    filter: blur(6px);
+  }
+  60% {
+    opacity: 1;
+    filter: blur(0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+/* Delayed by SPLASH_HANDOFF_MS (splash-logo.tsx): the LT-01 Lottie may take over before it starts. */
+@utility splash-logo-in {
+  animation: logo-reveal 650ms cubic-bezier(0.2, 0.8, 0.2, 1) 250ms both;
+}
+@utility splash-tagline-in {
+  animation: fade 300ms ease-out 450ms both;
+}
+
+@utility motion-rise {
+  animation: rise 280ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@utility motion-pop {
+  animation: pop 160ms ease-out both;
+}
+@utility motion-fade {
+  animation: fade 220ms ease-out both;
+}
+
+/* Skeleton: neutral block with a soft moving sheen, sized by the element it stands in for. */
+@utility skeleton {
+  border-radius: 10px;
+  background: linear-gradient(90deg, #f0f1f3 25%, #f7f8f9 37%, #f0f1f3 63%) 0 0 / 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+/* Dialogs (Modal, cart sheet): content slides/fades in, the scrim fades. */
+dialog[open] > div {
+  animation: sheet-up 240ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+dialog[open]::backdrop {
+  animation: fade 200ms ease-out both;
+}

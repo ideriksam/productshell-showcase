@@ -1,0 +1,6 @@
+{
+  "status": "rejected",
+  "problems": [
+    "Not distributed with this showcase: redistribution terms for the supplied package have not been established. The production application merges it; see SNAPSHOT.md."
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "toor-dal-1kg": {
+    "sha256": "b3ba4989cb6845dccd9412a53880d2df3b840ab7426f234f09e68e541814365d",
+    "originalBytes": 1654031,
+    "src": "/catalog/placeholder.svg",
+    "width": 904,
+    "height": 960,
+    "bytes": 139344
+  },
+  "sona-masoori-5kg": {
+    "sha256": "908302c52e1355fe3bc0fcda66c03342989cd8732e5347cde4c1546e43ffbf0e",
+    "originalBytes": 1960423,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 161634
+  },
+  "sona-masoori-10kg": {
+    "sha256": "9c265c417727246f6782ed43a506d0f9a4a9cde6267acf60f4b9cae087ddbfe6",
+    "originalBytes": 1892408,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 144320
+  },
+  "basmati-1kg": {
+    "sha256": "a0c1c164ada51890a5ad206b3aaa9a9572a8f7766617460701fb59adcf43c713",
+    "originalBytes": 1897142,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 145550
+  },
+  "idli-rice-5kg": {
+    "sha256": "7bbebdedacb5ad78a0dba0d30536580ed76f69ab44023a7c27ba24921daf39ad",
+    "originalBytes": 1918376,
+    "src": "/catalog/placeholder.svg",
+    "width": 924,
+    "height": 960,
+    "bytes": 153032
+  },
+  "groundnut-oil-1l": {
+    "sha256": "2d8d40c91dba54dd9f06bf4151e4d0b814aa9d9dbcc737d85c5729471dd1b5f1",
+    "originalBytes": 1735380,
+    "src": "/catalog/placeholder.svg",
+    "width": 640,
+    "height": 960,
+    "bytes": 60950
+  },
+  "coconut-oil-500ml": {
+    "sha256": "7fd73baab0d112e7ec9cbe0646906ffbf2a8e5f5662856eede36832839e6d01a",
+    "originalBytes": 1773306,
+    "src": "/catalog/placeholder.svg",
+    "width": 640,
+    "height": 960,
+    "bytes": 64212
+  },
+  "sunflower-oil-5l": {
+    "sha256": "d18f48999c8a2240fd6f91cec71e43c20f96efbe5d381346388708176e03cd71",
+    "originalBytes": 1471802,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 110624
+  },
+  "aavin-milk-1l": {
+    "sha256": "6bfd8e271d1a0d304b8fb0d5c810abfe3e232604790acd27a94c20be0634f6cb",
+    "originalBytes": 1547761,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 97554
+  },
+  "amul-milk-1l": {
+    "sha256": "b36151571fc50c4598710f6be4bdbc270d84a6cca54d371bac0023775929ba52",
+    "originalBytes": 1491152,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 877,
+    "bytes": 80114
+  },
+  "nandini-milk-1l": {
+    "sha256": "3f57c8d3d9f9ed27f194f2fcd886be590c675a86d86323456dc9951b0723a949",
+    "originalBytes": 1344311,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 877,
+    "bytes": 83784
+  },
+  "milkymist-milk-1l": {
+    "sha256": "1fd2e597d0f62459f6f5439be0decd5b69473707653af255b3ddf50d0d6ed126",
+    "originalBytes": 1871239,
+    "src": "/catalog/placeholder.svg",
+    "width": 640,
+    "height": 960,
+    "bytes": 60344
+  },
+  "boost-original-100g": {
+    "sha256": "809dba5a6c1c3146e2f93b2e304b91e25c2318e2b3c8ec173090f304141658b0",
+    "originalBytes": 1893295,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 137062
+  },
+  "horlicks-500g": {
+    "sha256": "4986be7582a1fb33ff436c089c7b876356d504829581d6755dace0c97f60849f",
+    "originalBytes": 2000838,
+    "src": "/catalog/placeholder.svg",
+    "width": 640,
+    "height": 960,
+    "bytes": 64414
+  },
+  "fresh-curd-500g": {
+    "sha256": "11f500a5dece24f9a106766f154ea84568904560d150680abc2f70ccf9104988",
+    "originalBytes": 1801682,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 63954
+  },
+  "moong-dal-500g": {
+    "sha256": "768bfdfdbba716491cdfc4c8510b24e982bd147c64997bf0d6848a498f828e9a",
+    "originalBytes": 1966286,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 167750
+  },
+  "chana-dal-500g": {
+    "sha256": "b2f6bfd2c55e3cff51eaa0345f46dd9d6de519273eccc4db7fe661d34d9c99fb",
+    "originalBytes": 1787841,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 146540
+  },
+  "urad-dal-500g": {
+    "sha256": "f6a3c17ac4b546c5844fae5ca143a1e899612f344a396cbbe69bb4d518516ecc",
+    "originalBytes": 1770420,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 127056
+  },
+  "basmati-5kg": {
+    "sha256": "763ccceaee4ca15bb288bd9a648c14f5a6a0a3010fa4dd509cbfbb1609717986",
+    "originalBytes": 2491896,
+    "src": "/catalog/placeholder.svg",
+    "width": 900,
+    "height": 960,
+    "bytes": 234364
+  },
+  "ponni-boiled-rice-5kg": {
+    "sha256": "25de32fa5cb9ec1cd16ad8cc65ee594cf2e541246660915cf3f5fa34f4da4bc8",
+    "originalBytes": 1735720,
+    "src": "/catalog/placeholder.svg",
+    "width": 917,
+    "height": 960,
+    "bytes": 124486
+  },
+  "sunflower-oil-1l": {
+    "sha256": "9f69989e969ae97a56bd259bb1d77b2f38b08fd063b2ae36fd2a8a732273f045",
+    "originalBytes": 1852507,
+    "src": "/catalog/placeholder.svg",
+    "width": 640,
+    "height": 960,
+    "bytes": 72770
+  },
+  "nandini-milk-500ml": {
+    "sha256": "d7b0675d3004d9efa337d504c2c23eff138af74357cf0b2240fc683c0e5b5dea",
+    "originalBytes": 1332646,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 720,
+    "bytes": 75588
+  },
+  "modern-white-bread": {
+    "sha256": "e50a61672d0e2a7b02e7678d3e7f539e251a72a4ba81012113c23b56ac2ca0a0",
+    "originalBytes": 1209892,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 95462
+  },
+  "white-eggs-6-pack": {
+    "sha256": "6f8e9a7a49e182db526a854e0cb0f3ed2050d103b4c186cd61ded7a858b645ac",
+    "originalBytes": 1958491,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 69892
+  },
+  "paneer-200g": {
+    "sha256": "8f19bcda138894d7dbac6fd9bb93bc8f35301ccb09fc0389ba3fdb0949939f6a",
+    "originalBytes": 2226968,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 87936
+  },
+  "red-label-tea": {
+    "sha256": "696e4d7f37b06c7ae504cfbe0e0350dcfff2361030a3bb405bd495a8c2515339",
+    "originalBytes": 1727023,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 877,
+    "bytes": 94700
+  },
+  "bru-instant-coffee": {
+    "sha256": "6717dd622eb47af1e1ebe70a95f672a3c06c3b484dd6a6291019d864c9229faa",
+    "originalBytes": 1382240,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 877,
+    "bytes": 104702
+  },
+  "green-tea-bags": {
+    "sha256": "4db4382629865432ecb2a5846e884701c6534950ea5102e672dac8ec5cbfab42",
+    "originalBytes": 2119946,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 74834
+  },
+  "lays-classic": {
+    "sha256": "1d18eaa319cce020bc57c02956ae6a3dbbde8349f41b39623eda975fe6200e97",
+    "originalBytes": 1500207,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 110354
+  },
+  "kurkure": {
+    "sha256": "144e2e3aa5ab64aa6fc3fceda023d34447844efa71ac9cfa2350e12ce85fa627",
+    "originalBytes": 1693191,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 138000
+  },
+  "bingo-mad-angles": {
+    "sha256": "79761a7eb5e6b6126a69edf8254e125b84ee08495899ad8c3033acb94eee21e8",
+    "originalBytes": 1837572,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 134808
+  },
+  "protein-powder": {
+    "sha256": "903de1bbc1ca185a9aff7591eb85e67f3a6d955930e43c86bc7622621ca8aaf6",
+    "originalBytes": 1560148,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 73366
+  },
+  "vim-dishwash-liquid": {
+    "sha256": "90112c868c27aa0783ff2c9b65afcdf06685c9dea41822a999054662ba155be5",
+    "originalBytes": 966493,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 86758
+  },
+  "lizol-floor-cleaner": {
+    "sha256": "42bbeebb4d529b4c3ce2b52065617e625b26a5275cf9fdac5846959752168390",
+    "originalBytes": 1075350,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 72822
+  },
+  "scrub-pad": {
+    "sha256": "5a68ca3302bab8267884eda3e9046d5f246f0cd6f24f9adee78245f5ee5640e8",
+    "originalBytes": 2553482,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 155696
+  },
+  "drumstick": {
+    "sha256": "1880fc292034426bf7ec36741e4fbf24f1cc1ac63ff718ed780b8ed1505b23ce",
+    "originalBytes": 2143900,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 93736
+  },
+  "brinjal": {
+    "sha256": "e018f85e7edd4bd41c984b03fcb2ab26c182dec943d58df30074846b1ad484d8",
+    "originalBytes": 2285601,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 120694
+  },
+  "tomatoes-local": {
+    "sha256": "15d2ce4b26b075a2e89689cbafc47b34f8808771b4ced8b9418c98ed3d0e7dbb",
+    "originalBytes": 2354532,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 125508
+  },
+  "onions-small-shallots": {
+    "sha256": "cb1616b56df46f04efcf3bd977989459e72af714d2ba216ebd63dd08194bf247",
+    "originalBytes": 2069540,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 98436
+  },
+  "onions-big": {
+    "sha256": "ba87fb7fa8ccc8b288c9aa34fdad1fb135ef06ae784c2c6d9bf022d4ef5a5c21",
+    "originalBytes": 2381699,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 105242
+  },
+  "coriander-leaves": {
+    "sha256": "b4966b82df2795ff63babf4ccd278ecd53cca9920fab36e6c5fd87080ab51d41",
+    "originalBytes": 2047226,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 99272
+  },
+  "aachi-sambar-powder-200g": {
+    "sha256": "4df6ab0b2261c6f8522e73b2bc383907adf433e0c5bbc4504d68070373a70289",
+    "originalBytes": 1807448,
+    "src": "/catalog/placeholder.svg",
+    "width": 877,
+    "height": 960,
+    "bytes": 135010
+  },
+  "tamarind-block": {
+    "sha256": "4c8b2c4ec83e8063b95d401215a137db69f3918a73a541f25353879bc758cb2d",
+    "originalBytes": 2651385,
+    "src": "/catalog/placeholder.svg",
+    "width": 960,
+    "height": 640,
+    "bytes": 155054
+  }
+}
