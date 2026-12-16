@@ -84,6 +84,7 @@ beforeEach(() => {
   provider.mockClear();
   vi.stubGlobal("fetch", provider);
   vi.stubEnv("LLM_INTENT_ENABLED", "true");
+  vi.stubEnv("GROQ_STT_ENABLED", "true");
   vi.stubEnv("GROQ_API_KEY", "test-key-not-real");
   vi.stubEnv("AI_KILL_SWITCH", "");
   vi.stubEnv("UPSTASH_REDIS_REST_URL", "");

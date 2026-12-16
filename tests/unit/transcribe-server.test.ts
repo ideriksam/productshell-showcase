@@ -264,6 +264,8 @@ describe("Groq transcription (server adapter)", () => {
 });
 
 describe("/api/transcribe route", () => {
+  // Groq transcription is on for these route tests, whatever the runner's environment says.
+  beforeEach(() => vi.stubEnv("GROQ_STT_ENABLED", "true"));
   afterEach(() => vi.unstubAllEnvs());
 
   it("GET reports availability without exposing the key", async () => {
